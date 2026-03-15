@@ -1,0 +1,1754 @@
+<p>
+    &lt;!DOCTYPE html&gt;
+</p>
+<p>
+    &lt;html lang="en"&gt;
+</p>
+<p>
+    &lt;head&gt;
+</p>
+<p>
+        &lt;meta charset="UTF-8"&gt;
+</p>
+<p>
+        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+</p>
+<p>
+        &lt;title&gt;Creative Portfolio&lt;/title&gt;
+</p>
+<p>
+        &lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+</p>
+<p>
+        &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+</p>
+<p>
+        &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
+</p>
+<p>
+        &lt;link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"&gt;
+</p>
+<p>
+        &lt;script src="https://unpkg.com/lucide@latest"&gt;&lt;/script&gt;
+</p>
+<p>
+        &lt;style&gt;
+</p>
+<p>
+            :root {
+</p>
+<p>
+                --primary: #0a0a0a;
+</p>
+<p>
+                --accent: #d4af37;
+</p>
+<p>
+                --text: #f5f5f5;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            * {
+</p>
+<p>
+                margin: 0;
+</p>
+<p>
+                padding: 0;
+</p>
+<p>
+                box-sizing: border-box;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            body {
+</p>
+<p>
+                font-family: 'Inter', sans-serif;
+</p>
+<p>
+                background-color: var(--primary);
+</p>
+<p>
+                color: var(--text);
+</p>
+<p>
+                overflow-x: hidden;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .serif {
+</p>
+<p>
+                font-family: 'Playfair Display', serif;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .editable {
+</p>
+<p>
+                outline: none;
+</p>
+<p>
+                transition: all 0.3s ease;
+</p>
+<p>
+                border: 1px solid transparent;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .editable:hover {
+</p>
+<p>
+                background: rgba(212, 175, 55, 0.05);
+</p>
+<p>
+                border-color: rgba(212, 175, 55, 0.3);
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .editable:focus {
+</p>
+<p>
+                background: rgba(212, 175, 55, 0.1);
+</p>
+<p>
+                border-color: var(--accent);
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .gradient-text {
+</p>
+<p>
+                background: linear-gradient(135deg, #d4af37 0%, #f4e5c2 50%, #d4af37 100%);
+</p>
+<p>
+                -webkit-background-clip: text;
+</p>
+<p>
+                -webkit-text-fill-color: transparent;
+</p>
+<p>
+                background-clip: text;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .hero-gradient {
+</p>
+<p>
+                background: radial-gradient(ellipse at top, rgba(212, 175, 55, 0.15) 0%, transparent 50%);
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .glass {
+</p>
+<p>
+                background: rgba(255, 255, 255, 0.03);
+</p>
+<p>
+                backdrop-filter: blur(20px);
+</p>
+<p>
+                border: 1px solid rgba(255, 255, 255, 0.05);
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .project-card {
+</p>
+<p>
+                transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .project-card:hover {
+</p>
+<p>
+                transform: translateY(-10px);
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .project-card:hover .project-overlay {
+</p>
+<p>
+                opacity: 1;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .project-overlay {
+</p>
+<p>
+                opacity: 0;
+</p>
+<p>
+                transition: opacity 0.4s ease;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .skill-bar {
+</p>
+<p>
+                background: linear-gradient(90deg, var(--accent) 0%, #f4e5c2 100%);
+</p>
+<p>
+                height: 2px;
+</p>
+<p>
+                transform-origin: left;
+</p>
+<p>
+                animation: grow 1.5s ease-out forwards;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            @keyframes grow {
+</p>
+<p>
+                from { transform: scaleX(0); }
+</p>
+<p>
+                to { transform: scaleX(1); }
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .floating {
+</p>
+<p>
+                animation: float 6s ease-in-out infinite;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            @keyframes float {
+</p>
+<p>
+                0%, 100% { transform: translateY(0px); }
+</p>
+<p>
+                50% { transform: translateY(-20px); }
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .cursor-glow {
+</p>
+<p>
+                width: 400px;
+</p>
+<p>
+                height: 400px;
+</p>
+<p>
+                background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+</p>
+<p>
+                position: fixed;
+</p>
+<p>
+                pointer-events: none;
+</p>
+<p>
+                z-index: 0;
+</p>
+<p>
+                transform: translate(-50%, -50%);
+</p>
+<p>
+                transition: opacity 0.3s;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .nav-link {
+</p>
+<p>
+                position: relative;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .nav-link::after {
+</p>
+<p>
+                content: '';
+</p>
+<p>
+                position: absolute;
+</p>
+<p>
+                width: 0;
+</p>
+<p>
+                height: 1px;
+</p>
+<p>
+                bottom: -4px;
+</p>
+<p>
+                left: 0;
+</p>
+<p>
+                background-color: var(--accent);
+</p>
+<p>
+                transition: width 0.3s ease;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .nav-link:hover::after {
+</p>
+<p>
+                width: 100%;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .reveal {
+</p>
+<p>
+                opacity: 0;
+</p>
+<p>
+                transform: translateY(30px);
+</p>
+<p>
+                transition: all 0.8s ease-out;
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .reveal.active {
+</p>
+<p>
+                opacity: 1;
+</p>
+<p>
+                transform: translateY(0);
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .image-placeholder {
+</p>
+<p>
+                background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+</p>
+<p>
+                border: 1px dashed rgba(212, 175, 55, 0.3);
+</p>
+<p>
+            }
+</p>
+<p>
+        &lt;/style&gt;
+</p>
+<p>
+    &lt;/head&gt;
+</p>
+<p>
+    &lt;body class="antialiased selection:bg-yellow-600 selection:text-black"&gt;
+</p>
+<p>
+        &lt;!-- Cursor Glow Effect --&gt;
+</p>
+<p>
+        &lt;div class="cursor-glow" id="cursorGlow"&gt;&lt;/div&gt;
+</p>
+<p>
+        &lt;!-- Navigation --&gt;
+</p>
+<p>
+        &lt;nav class="fixed top-0 w-full z-50 glass px-8 py-6 transition-all duration-300" id="navbar"&gt;
+</p>
+<p>
+            &lt;div class="max-w-7xl mx-auto flex justify-between items-center"&gt;
+</p>
+<p>
+                &lt;div class="editable text-2xl font-bold tracking-wider" contenteditable="true"&gt;
+</p>
+<p>
+                    PORTFOLIO
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;div class="hidden md:flex space-x-8 text-sm tracking-widest"&gt;
+</p>
+<p>
+                    &lt;a href="#about" class="nav-link hover:text-yellow-500 transition-colors"&gt;ABOUT&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#work" class="nav-link hover:text-yellow-500 transition-colors"&gt;WORK&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#skills" class="nav-link hover:text-yellow-500 transition-colors"&gt;SKILLS&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#contact" class="nav-link hover:text-yellow-500 transition-colors"&gt;CONTACT&lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;button class="md:hidden" onclick="toggleMenu()"&gt;
+</p>
+<p>
+                    &lt;i data-lucide="menu" class="w-6 h-6"&gt;&lt;/i&gt;
+</p>
+<p>
+                &lt;/button&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/nav&gt;
+</p>
+<p>
+        &lt;!-- Mobile Menu --&gt;
+</p>
+<p>
+        &lt;div id="mobileMenu" class="fixed inset-0 z-40 bg-black/95 hidden flex-col items-center justify-center space-y-8 text-2xl"&gt;
+</p>
+<p>
+            &lt;a href="#about" onclick="toggleMenu()" class="hover:text-yellow-500"&gt;ABOUT&lt;/a&gt;
+</p>
+<p>
+            &lt;a href="#work" onclick="toggleMenu()" class="hover:text-yellow-500"&gt;WORK&lt;/a&gt;
+</p>
+<p>
+            &lt;a href="#skills" onclick="toggleMenu()" class="hover:text-yellow-500"&gt;SKILLS&lt;/a&gt;
+</p>
+<p>
+            &lt;a href="#contact" onclick="toggleMenu()" class="hover-text-yellow-500"&gt;CONTACT&lt;/a&gt;
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+        &lt;!-- Hero Section --&gt;
+</p>
+<p>
+        &lt;section class="relative min-h-screen flex items-center justify-center hero-gradient pt-20"&gt;
+</p>
+<p>
+            &lt;div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-12 items-center"&gt;
+</p>
+<p>
+                &lt;div class="space-y-8 z-10"&gt;
+</p>
+<p>
+                    &lt;div class="reveal"&gt;
+</p>
+<p>
+                        &lt;p class="text-yellow-500 tracking-[0.3em] text-sm mb-4 editable" contenteditable="true"&gt;CREATIVE DIRECTOR &amp; DESIGNER&lt;/p&gt;
+</p>
+<p>
+                        &lt;h1 class="serif text-6xl md:text-8xl font-bold leading-tight editable" contenteditable="true"&gt;
+</p>
+<p>
+                            Crafting &lt;span class="gradient-text italic"&gt;Digital&lt;/span&gt; Experiences
+</p>
+<p>
+                        &lt;/h1&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;p class="text-gray-400 text-lg max-w-md leading-relaxed reveal editable" contenteditable="true"&gt;
+</p>
+<p>
+                        I transform ideas into immersive digital realities. Specializing in brand identity, UI/UX design, and creative direction for forward-thinking companies.
+</p>
+<p>
+                    &lt;/p&gt;
+</p>
+<p>
+                    &lt;div class="flex gap-4 reveal"&gt;
+</p>
+<p>
+                        &lt;button onclick="scrollToSection('work')" class="px-8 py-4 bg-yellow-600 text-black font-semibold hover:bg-yellow-500 transition-all transform hover:scale-105"&gt;
+</p>
+<p>
+                            View Work
+</p>
+<p>
+                        &lt;/button&gt;
+</p>
+<p>
+                        &lt;button onclick="scrollToSection('contact')" class="px-8 py-4 border border-yellow-600 text-yellow-500 hover:bg-yellow-600/10 transition-all"&gt;
+</p>
+<p>
+                            Get in Touch
+</p>
+<p>
+                        &lt;/button&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;div class="relative reveal"&gt;
+</p>
+<p>
+                    &lt;div class="floating"&gt;
+</p>
+<p>
+                        &lt;div class="image-placeholder w-full aspect-[3/4] rounded-lg flex items-center justify-center text-yellow-600/50"&gt;
+</p>
+<p>
+                            &lt;div class="text-center"&gt;
+</p>
+<p>
+                                &lt;i data-lucide="image" class="w-16 h-16 mx-auto mb-4"&gt;&lt;/i&gt;
+</p>
+<p>
+                                &lt;p class="text-sm tracking-widest"&gt;YOUR PHOTO HERE&lt;/p&gt;
+</p>
+<p>
+                                &lt;p class="text-xs mt-2 opacity-50"&gt;Click to edit&lt;/p&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;div class="absolute -bottom-6 -right-6 w-48 h-48 border border-yellow-600/30 rounded-lg -z-10"&gt;&lt;/div&gt;
+</p>
+<p>
+                    &lt;div class="absolute -top-6 -left-6 w-48 h-48 border border-yellow-600/30 rounded-lg -z-10"&gt;&lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+            &lt;div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce"&gt;
+</p>
+<p>
+                &lt;i data-lucide="chevron-down" class="w-6 h-6 text-yellow-600"&gt;&lt;/i&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- About Section --&gt;
+</p>
+<p>
+        &lt;section id="about" class="py-32 relative"&gt;
+</p>
+<p>
+            &lt;div class="max-w-7xl mx-auto px-8"&gt;
+</p>
+<p>
+                &lt;div class="grid md:grid-cols-3 gap-16"&gt;
+</p>
+<p>
+                    &lt;div class="reveal"&gt;
+</p>
+<p>
+                        &lt;h2 class="serif text-4xl font-bold mb-6 editable" contenteditable="true"&gt;About Me&lt;/h2&gt;
+</p>
+<p>
+                        &lt;div class="w-20 h-1 bg-yellow-600 mb-8"&gt;&lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;div class="md:col-span-2 space-y-6 reveal"&gt;
+</p>
+<p>
+                        &lt;p class="text-xl text-gray-300 leading-relaxed editable" contenteditable="true"&gt;
+</p>
+<p>
+                            With over a decade of experience in digital design, I've had the privilege of working with startups, agencies, and Fortune 500 companies. My approach combines strategic thinking with aesthetic excellence.
+</p>
+<p>
+                        &lt;/p&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 leading-relaxed editable" contenteditable="true"&gt;
+</p>
+<p>
+                            I believe that great design is invisible—it should feel inevitable, like it couldn't have been any other way. Every pixel, every interaction, every moment is an opportunity to create something meaningful.
+</p>
+<p>
+                        &lt;/p&gt;
+</p>
+<p>
+</p>
+<p>
+                        &lt;div class="grid grid-cols-3 gap-8 pt-8"&gt;
+</p>
+<p>
+                            &lt;div class="text-center reveal"&gt;
+</p>
+<p>
+                                &lt;div class="serif text-4xl font-bold gradient-text mb-2 editable" contenteditable="true"&gt;150+&lt;/div&gt;
+</p>
+<p>
+                                &lt;div class="text-sm text-gray-500 tracking-widest editable" contenteditable="true"&gt;PROJECTS&lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="text-center reveal"&gt;
+</p>
+<p>
+                                &lt;div class="serif text-4xl font-bold gradient-text mb-2 editable" contenteditable="true"&gt;12&lt;/div&gt;
+</p>
+<p>
+                                &lt;div class="text-sm text-gray-500 tracking-widest editable" contenteditable="true"&gt;YEARS EXP&lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="text-center reveal"&gt;
+</p>
+<p>
+                                &lt;div class="serif text-4xl font-bold gradient-text mb-2 editable" contenteditable="true"&gt;40+&lt;/div&gt;
+</p>
+<p>
+                                &lt;div class="text-sm text-gray-500 tracking-widest editable" contenteditable="true"&gt;AWARDS&lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Work Section --&gt;
+</p>
+<p>
+        &lt;section id="work" class="py-32 bg-neutral-900/30"&gt;
+</p>
+<p>
+            &lt;div class="max-w-7xl mx-auto px-8"&gt;
+</p>
+<p>
+                &lt;div class="flex justify-between items-end mb-16 reveal"&gt;
+</p>
+<p>
+                    &lt;div&gt;
+</p>
+<p>
+                        &lt;p class="text-yellow-500 tracking-[0.3em] text-sm mb-2 editable" contenteditable="true"&gt;PORTFOLIO&lt;/p&gt;
+</p>
+<p>
+                        &lt;h2 class="serif text-5xl font-bold editable" contenteditable="true"&gt;Selected Work&lt;/h2&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;button class="hidden md:flex items-center gap-2 text-yellow-500 hover:text-yellow-400 transition-colors" onclick="addProject()"&gt;
+</p>
+<p>
+                        &lt;i data-lucide="plus" class="w-5 h-5"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;span&gt;Add Project&lt;/span&gt;
+</p>
+<p>
+                    &lt;/button&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projectsGrid"&gt;
+</p>
+<p>
+                    &lt;!-- Project 1 --&gt;
+</p>
+<p>
+                    &lt;div class="project-card group relative overflow-hidden rounded-lg reveal"&gt;
+</p>
+<p>
+                        &lt;div class="image-placeholder aspect-[4/5] flex items-center justify-center"&gt;
+</p>
+<p>
+                            &lt;i data-lucide="layout" class="w-12 h-12 text-yellow-600/30"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="project-overlay absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent flex flex-col justify-end p-8"&gt;
+</p>
+<p>
+                            &lt;p class="text-yellow-500 text-sm tracking-widest mb-2 editable" contenteditable="true"&gt;BRAND IDENTITY&lt;/p&gt;
+</p>
+<p>
+                            &lt;h3 class="serif text-2xl font-bold mb-2 editable" contenteditable="true"&gt;Luxe Fashion House&lt;/h3&gt;
+</p>
+<p>
+                            &lt;p class="text-gray-400 text-sm editable" contenteditable="true"&gt;Complete brand overhaul for luxury fashion retailer&lt;/p&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Project 2 --&gt;
+</p>
+<p>
+                    &lt;div class="project-card group relative overflow-hidden rounded-lg reveal"&gt;
+</p>
+<p>
+                        &lt;div class="image-placeholder aspect-[4/5] flex items-center justify-center"&gt;
+</p>
+<p>
+                            &lt;i data-lucide="smartphone" class="w-12 h-12 text-yellow-600/30"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="project-overlay absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent flex flex-col justify-end p-8"&gt;
+</p>
+<p>
+                            &lt;p class="text-yellow-500 text-sm tracking-widest mb-2 editable" contenteditable="true"&gt;UI/UX DESIGN&lt;/p&gt;
+</p>
+<p>
+                            &lt;h3 class="serif text-2xl font-bold mb-2 editable" contenteditable="true"&gt;FinTech App&lt;/h3&gt;
+</p>
+<p>
+                            &lt;p class="text-gray-400 text-sm editable" contenteditable="true"&gt;Mobile banking experience redesign&lt;/p&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Project 3 --&gt;
+</p>
+<p>
+                    &lt;div class="project-card group relative overflow-hidden rounded-lg reveal"&gt;
+</p>
+<p>
+                        &lt;div class="image-placeholder aspect-[4/5] flex items-center justify-center"&gt;
+</p>
+<p>
+                            &lt;i data-lucide="globe" class="w-12 h-12 text-yellow-600/30"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="project-overlay absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent flex flex-col justify-end p-8"&gt;
+</p>
+<p>
+                            &lt;p class="text-yellow-500 text-sm tracking-widest mb-2 editable" contenteditable="true"&gt;WEB DESIGN&lt;/p&gt;
+</p>
+<p>
+                            &lt;h3 class="serif text-2xl font-bold mb-2 editable" contenteditable="true"&gt;Architecture Studio&lt;/h3&gt;
+</p>
+<p>
+                            &lt;p class="text-gray-400 text-sm editable" contenteditable="true"&gt;Immersive website for award-winning architects&lt;/p&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Project 4 --&gt;
+</p>
+<p>
+                    &lt;div class="project-card group relative overflow-hidden rounded-lg reveal"&gt;
+</p>
+<p>
+                        &lt;div class="image-placeholder aspect-[4/5] flex items-center justify-center"&gt;
+</p>
+<p>
+                            &lt;i data-lucide="palette" class="w-12 h-12 text-yellow-600/30"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="project-overlay absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent flex flex-col justify-end p-8"&gt;
+</p>
+<p>
+                            &lt;p class="text-yellow-500 text-sm tracking-widest mb-2 editable" contenteditable="true"&gt;ART DIRECTION&lt;/p&gt;
+</p>
+<p>
+                            &lt;h3 class="serif text-2xl font-bold mb-2 editable" contenteditable="true"&gt;Magazine Editorial&lt;/h3&gt;
+</p>
+<p>
+                            &lt;p class="text-gray-400 text-sm editable" contenteditable="true"&gt;Visual direction for premium publication&lt;/p&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Project 5 --&gt;
+</p>
+<p>
+                    &lt;div class="project-card group relative overflow-hidden rounded-lg reveal"&gt;
+</p>
+<p>
+                        &lt;div class="image-placeholder aspect-[4/5] flex items-center justify-center"&gt;
+</p>
+<p>
+                            &lt;i data-lucide="box" class="w-12 h-12 text-yellow-600/30"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="project-overlay absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent flex flex-col justify-end p-8"&gt;
+</p>
+<p>
+                            &lt;p class="text-yellow-500 text-sm tracking-widest mb-2 editable" contenteditable="true"&gt;PACKAGING&lt;/p&gt;
+</p>
+<p>
+                            &lt;h3 class="serif text-2xl font-bold mb-2 editable" contenteditable="true"&gt;Organic Skincare&lt;/h3&gt;
+</p>
+<p>
+                            &lt;p class="text-gray-400 text-sm editable" contenteditable="true"&gt;Sustainable packaging design system&lt;/p&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Project 6 --&gt;
+</p>
+<p>
+                    &lt;div class="project-card group relative overflow-hidden rounded-lg reveal"&gt;
+</p>
+<p>
+                        &lt;div class="image-placeholder aspect-[4/5] flex items-center justify-center"&gt;
+</p>
+<p>
+                            &lt;i data-lucide="video" class="w-12 h-12 text-yellow-600/30"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="project-overlay absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent flex flex-col justify-end p-8"&gt;
+</p>
+<p>
+                            &lt;p class="text-yellow-500 text-sm tracking-widest mb-2 editable" contenteditable="true"&gt;MOTION&lt;/p&gt;
+</p>
+<p>
+                            &lt;h3 class="serif text-2xl font-bold mb-2 editable" contenteditable="true"&gt;Product Launch&lt;/h3&gt;
+</p>
+<p>
+                            &lt;p class="text-gray-400 text-sm editable" contenteditable="true"&gt;Animated campaign for tech startup&lt;/p&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Skills Section --&gt;
+</p>
+<p>
+        &lt;section id="skills" class="py-32"&gt;
+</p>
+<p>
+            &lt;div class="max-w-7xl mx-auto px-8"&gt;
+</p>
+<p>
+                &lt;div class="grid md:grid-cols-2 gap-16"&gt;
+</p>
+<p>
+                    &lt;div class="reveal"&gt;
+</p>
+<p>
+                        &lt;p class="text-yellow-500 tracking-[0.3em] text-sm mb-4 editable" contenteditable="true"&gt;EXPERTISE&lt;/p&gt;
+</p>
+<p>
+                        &lt;h2 class="serif text-5xl font-bold mb-8 editable" contenteditable="true"&gt;Skills &amp; Capabilities&lt;/h2&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 leading-relaxed mb-8 editable" contenteditable="true"&gt;
+</p>
+<p>
+                            A multidisciplinary approach combining design thinking with technical execution. Every skill is honed to deliver exceptional results.
+</p>
+<p>
+                        &lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                    &lt;div class="space-y-8 reveal"&gt;
+</p>
+<p>
+                        &lt;div class="skill-item"&gt;
+</p>
+<p>
+                            &lt;div class="flex justify-between mb-2"&gt;
+</p>
+<p>
+                                &lt;span class="font-semibold editable" contenteditable="true"&gt;Brand Strategy&lt;/span&gt;
+</p>
+<p>
+                                &lt;span class="text-yellow-500 editable" contenteditable="true"&gt;95%&lt;/span&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="w-full bg-gray-800 h-0.5"&gt;
+</p>
+<p>
+                                &lt;div class="skill-bar" style="width: 95%"&gt;&lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                        &lt;div class="skill-item"&gt;
+</p>
+<p>
+                            &lt;div class="flex justify-between mb-2"&gt;
+</p>
+<p>
+                                &lt;span class="font-semibold editable" contenteditable="true"&gt;UI/UX Design&lt;/span&gt;
+</p>
+<p>
+                                &lt;span class="text-yellow-500 editable" contenteditable="true"&gt;98%&lt;/span&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="w-full bg-gray-800 h-0.5"&gt;
+</p>
+<p>
+                                &lt;div class="skill-bar" style="width: 98%"&gt;&lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                        &lt;div class="skill-item"&gt;
+</p>
+<p>
+                            &lt;div class="flex justify-between mb-2"&gt;
+</p>
+<p>
+                                &lt;span class="font-semibold editable" contenteditable="true"&gt;Motion Design&lt;/span&gt;
+</p>
+<p>
+                                &lt;span class="text-yellow-500 editable" contenteditable="true"&gt;85%&lt;/span&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="w-full bg-gray-800 h-0.5"&gt;
+</p>
+<p>
+                                &lt;div class="skill-bar" style="width: 85%"&gt;&lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                        &lt;div class="skill-item"&gt;
+</p>
+<p>
+                            &lt;div class="flex justify-between mb-2"&gt;
+</p>
+<p>
+                                &lt;span class="font-semibold editable" contenteditable="true"&gt;Art Direction&lt;/span&gt;
+</p>
+<p>
+                                &lt;span class="text-yellow-500 editable" contenteditable="true"&gt;92%&lt;/span&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="w-full bg-gray-800 h-0.5"&gt;
+</p>
+<p>
+                                &lt;div class="skill-bar" style="width: 92%"&gt;&lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                        &lt;div class="skill-item"&gt;
+</p>
+<p>
+                            &lt;div class="flex justify-between mb-2"&gt;
+</p>
+<p>
+                                &lt;span class="font-semibold editable" contenteditable="true"&gt;Frontend Dev&lt;/span&gt;
+</p>
+<p>
+                                &lt;span class="text-yellow-500 editable" contenteditable="true"&gt;80%&lt;/span&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="w-full bg-gray-800 h-0.5"&gt;
+</p>
+<p>
+                                &lt;div class="skill-bar" style="width: 80%"&gt;&lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Contact Section --&gt;
+</p>
+<p>
+        &lt;section id="contact" class="py-32 bg-neutral-900/30 relative overflow-hidden"&gt;
+</p>
+<p>
+            &lt;div class="absolute inset-0 hero-gradient opacity-50"&gt;&lt;/div&gt;
+</p>
+<p>
+            &lt;div class="max-w-4xl mx-auto px-8 relative z-10 text-center"&gt;
+</p>
+<p>
+                &lt;div class="reveal"&gt;
+</p>
+<p>
+                    &lt;p class="text-yellow-500 tracking-[0.3em] text-sm mb-4 editable" contenteditable="true"&gt;LET'S CONNECT&lt;/p&gt;
+</p>
+<p>
+                    &lt;h2 class="serif text-6xl font-bold mb-8 editable" contenteditable="true"&gt;Start a Project&lt;/h2&gt;
+</p>
+<p>
+                    &lt;p class="text-gray-400 text-lg mb-12 max-w-2xl mx-auto editable" contenteditable="true"&gt;
+</p>
+<p>
+                        Have a project in mind? Let's create something extraordinary together. I'm always open to discussing new opportunities.
+</p>
+<p>
+                    &lt;/p&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                &lt;div class="glass rounded-2xl p-8 md:p-12 reveal"&gt;
+</p>
+<p>
+                    &lt;form class="space-y-6 text-left" onsubmit="event.preventDefault(); showNotification('Message sent successfully!');"&gt;
+</p>
+<p>
+                        &lt;div class="grid md:grid-cols-2 gap-6"&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-sm text-gray-400 mb-2"&gt;Name&lt;/label&gt;
+</p>
+<p>
+                                &lt;input type="text" class="w-full bg-black/30 border border-gray-700 rounded-lg px-4 py-3 focus:border-yellow-500 focus:outline-none transition-colors" placeholder="John Doe"&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-sm text-gray-400 mb-2"&gt;Email&lt;/label&gt;
+</p>
+<p>
+                                &lt;input type="email" class="w-full bg-black/30 border border-gray-700 rounded-lg px-4 py-3 focus:border-yellow-500 focus:outline-none transition-colors" placeholder="john@example.com"&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;div&gt;
+</p>
+<p>
+                            &lt;label class="block text-sm text-gray-400 mb-2"&gt;Project Type&lt;/label&gt;
+</p>
+<p>
+                            &lt;select class="w-full bg-black/30 border border-gray-700 rounded-lg px-4 py-3 focus:border-yellow-500 focus:outline-none transition-colors text-gray-300"&gt;
+</p>
+<p>
+                                &lt;option&gt;Brand Identity&lt;/option&gt;
+</p>
+<p>
+                                &lt;option&gt;Web Design&lt;/option&gt;
+</p>
+<p>
+                                &lt;option&gt;UI/UX Design&lt;/option&gt;
+</p>
+<p>
+                                &lt;option&gt;Art Direction&lt;/option&gt;
+</p>
+<p>
+                                &lt;option&gt;Other&lt;/option&gt;
+</p>
+<p>
+                            &lt;/select&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;div&gt;
+</p>
+<p>
+                            &lt;label class="block text-sm text-gray-400 mb-2"&gt;Message&lt;/label&gt;
+</p>
+<p>
+                            &lt;textarea rows="4" class="w-full bg-black/30 border border-gray-700 rounded-lg px-4 py-3 focus:border-yellow-500 focus:outline-none transition-colors" placeholder="Tell me about your project..."&gt;&lt;/textarea&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;button type="submit" class="w-full bg-yellow-600 text-black font-semibold py-4 rounded-lg hover:bg-yellow-500 transition-all transform hover:scale-[1.02]"&gt;
+</p>
+<p>
+                            Send Message
+</p>
+<p>
+                        &lt;/button&gt;
+</p>
+<p>
+                    &lt;/form&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                &lt;div class="flex justify-center gap-8 mt-12 reveal"&gt;
+</p>
+<p>
+                    &lt;a href="#" class="text-gray-400 hover:text-yellow-500 transition-colors"&gt;
+</p>
+<p>
+                        &lt;i data-lucide="twitter" class="w-6 h-6"&gt;&lt;/i&gt;
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#" class="text-gray-400 hover:text-yellow-500 transition-colors"&gt;
+</p>
+<p>
+                        &lt;i data-lucide="linkedin" class="w-6 h-6"&gt;&lt;/i&gt;
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#" class="text-gray-400 hover:text-yellow-500 transition-colors"&gt;
+</p>
+<p>
+                        &lt;i data-lucide="instagram" class="w-6 h-6"&gt;&lt;/i&gt;
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#" class="text-gray-400 hover:text-yellow-500 transition-colors"&gt;
+</p>
+<p>
+                        &lt;i data-lucide="dribbble" class="w-6 h-6"&gt;&lt;/i&gt;
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#" class="text-gray-400 hover:text-yellow-500 transition-colors"&gt;
+</p>
+<p>
+                        &lt;i data-lucide="github" class="w-6 h-6"&gt;&lt;/i&gt;
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                &lt;div class="mt-12 text-gray-500 text-sm editable" contenteditable="true"&gt;
+</p>
+<p>
+                    &lt;p&gt;email@example.com | +1 (555) 123-4567&lt;/p&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Footer --&gt;
+</p>
+<p>
+        &lt;footer class="py-8 border-t border-gray-800"&gt;
+</p>
+<p>
+            &lt;div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-4"&gt;
+</p>
+<p>
+                &lt;p class="text-gray-500 text-sm editable" contenteditable="true"&gt;© 2026 Portfolio. All rights reserved.&lt;/p&gt;
+</p>
+<p>
+                &lt;div class="flex gap-6 text-sm text-gray-500"&gt;
+</p>
+<p>
+                    &lt;a href="#" class="hover:text-yellow-500 transition-colors editable" contenteditable="true"&gt;Privacy&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#" class="hover:text-yellow-500 transition-colors editable" contenteditable="true"&gt;Terms&lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/footer&gt;
+</p>
+<p>
+        &lt;!-- Notification Toast --&gt;
+</p>
+<p>
+        &lt;div id="notification" class="fixed bottom-8 right-8 bg-yellow-600 text-black px-6 py-4 rounded-lg shadow-2xl transform translate-y-24 transition-transform duration-300 z-50 font-semibold"&gt;
+</p>
+<p>
+            Message sent successfully!
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+        &lt;!-- Edit Instructions --&gt;
+</p>
+<p>
+        &lt;div class="fixed bottom-8 left-8 glass px-4 py-3 rounded-lg text-xs text-gray-400 max-w-xs z-40 hidden md:block"&gt;
+</p>
+<p>
+            &lt;p class="flex items-center gap-2 mb-1"&gt;
+</p>
+<p>
+                &lt;i data-lucide="info" class="w-4 h-4 text-yellow-500"&gt;&lt;/i&gt;
+</p>
+<p>
+                &lt;span class="font-semibold text-yellow-500"&gt;Editable Mode&lt;/span&gt;
+</p>
+<p>
+            &lt;/p&gt;
+</p>
+<p>
+            &lt;p&gt;Click any text to edit directly. Changes are temporary until you save the HTML.&lt;/p&gt;
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+        &lt;script&gt;
+</p>
+<p>
+            // Initialize Lucide icons
+</p>
+<p>
+            lucide.createIcons();
+</p>
+<p>
+            // Cursor glow effect
+</p>
+<p>
+            document.addEventListener('mousemove', (e) =&gt; {
+</p>
+<p>
+                const glow = document.getElementById('cursorGlow');
+</p>
+<p>
+                glow.style.left = e.clientX + 'px';
+</p>
+<p>
+                glow.style.top = e.clientY + 'px';
+</p>
+<p>
+                glow.style.opacity = '1';
+</p>
+<p>
+            });
+</p>
+<p>
+            document.addEventListener('mouseleave', () =&gt; {
+</p>
+<p>
+                document.getElementById('cursorGlow').style.opacity = '0';
+</p>
+<p>
+            });
+</p>
+<p>
+            // Scroll reveal animation
+</p>
+<p>
+            const observerOptions = {
+</p>
+<p>
+                threshold: 0.1,
+</p>
+<p>
+                rootMargin: '0px 0px -50px 0px'
+</p>
+<p>
+            };
+</p>
+<p>
+            const observer = new IntersectionObserver((entries) =&gt; {
+</p>
+<p>
+                entries.forEach(entry =&gt; {
+</p>
+<p>
+                    if (entry.isIntersecting) {
+</p>
+<p>
+                        entry.target.classList.add('active');
+</p>
+<p>
+                    }
+</p>
+<p>
+                });
+</p>
+<p>
+            }, observerOptions);
+</p>
+<p>
+            document.querySelectorAll('.reveal').forEach(el =&gt; observer.observe(el));
+</p>
+<p>
+            // Navbar scroll effect
+</p>
+<p>
+            let lastScroll = 0;
+</p>
+<p>
+            window.addEventListener('scroll', () =&gt; {
+</p>
+<p>
+                const navbar = document.getElementById('navbar');
+</p>
+<p>
+                const currentScroll = window.pageYOffset;
+</p>
+<p>
+</p>
+<p>
+                if (currentScroll &gt; 100) {
+</p>
+<p>
+                    navbar.classList.add('py-4');
+</p>
+<p>
+                    navbar.classList.remove('py-6');
+</p>
+<p>
+                } else {
+</p>
+<p>
+                    navbar.classList.add('py-6');
+</p>
+<p>
+                    navbar.classList.remove('py-4');
+</p>
+<p>
+                }
+</p>
+<p>
+</p>
+<p>
+                lastScroll = currentScroll;
+</p>
+<p>
+            });
+</p>
+<p>
+            // Smooth scroll
+</p>
+<p>
+            function scrollToSection(id) {
+</p>
+<p>
+                document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+</p>
+<p>
+            }
+</p>
+<p>
+            // Mobile menu toggle
+</p>
+<p>
+            function toggleMenu() {
+</p>
+<p>
+                const menu = document.getElementById('mobileMenu');
+</p>
+<p>
+                menu.classList.toggle('hidden');
+</p>
+<p>
+                menu.classList.toggle('flex');
+</p>
+<p>
+            }
+</p>
+<p>
+            // Notification
+</p>
+<p>
+            function showNotification(message) {
+</p>
+<p>
+                const notif = document.getElementById('notification');
+</p>
+<p>
+                notif.textContent = message;
+</p>
+<p>
+                notif.classList.remove('translate-y-24');
+</p>
+<p>
+                setTimeout(() =&gt; {
+</p>
+<p>
+                    notif.classList.add('translate-y-24');
+</p>
+<p>
+                }, 3000);
+</p>
+<p>
+            }
+</p>
+<p>
+            // Add new project
+</p>
+<p>
+            function addProject() {
+</p>
+<p>
+                const grid = document.getElementById('projectsGrid');
+</p>
+<p>
+                const newProject = document.createElement('div');
+</p>
+<p>
+                newProject.className = 'project-card group relative overflow-hidden rounded-lg reveal active';
+</p>
+<p>
+                newProject.innerHTML = `
+</p>
+<p>
+                    &lt;div class="image-placeholder aspect-[4/5] flex items-center justify-center"&gt;
+</p>
+<p>
+                        &lt;i data-lucide="image" class="w-12 h-12 text-yellow-600/30"&gt;&lt;/i&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;div class="project-overlay absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent flex flex-col justify-end p-8"&gt;
+</p>
+<p>
+                        &lt;p class="text-yellow-500 text-sm tracking-widest mb-2 editable" contenteditable="true"&gt;NEW PROJECT&lt;/p&gt;
+</p>
+<p>
+                        &lt;h3 class="serif text-2xl font-bold mb-2 editable" contenteditable="true"&gt;Project Title&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 text-sm editable" contenteditable="true"&gt;Click to edit description&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                `;
+</p>
+<p>
+                grid.appendChild(newProject);
+</p>
+<p>
+                lucide.createIcons();
+</p>
+<p>
+</p>
+<p>
+                // Scroll to new project
+</p>
+<p>
+                newProject.scrollIntoView({ behavior: 'smooth', block: 'center' });
+</p>
+<p>
+            }
+</p>
+<p>
+            // Skill bar animation on scroll
+</p>
+<p>
+            const skillObserver = new IntersectionObserver((entries) =&gt; {
+</p>
+<p>
+                entries.forEach(entry =&gt; {
+</p>
+<p>
+                    if (entry.isIntersecting) {
+</p>
+<p>
+                        entry.target.querySelectorAll('.skill-bar').forEach(bar =&gt; {
+</p>
+<p>
+                            bar.style.animation = 'none';
+</p>
+<p>
+                            bar.offsetHeight; // Trigger reflow
+</p>
+<p>
+                            bar.style.animation = 'grow 1.5s ease-out forwards';
+</p>
+<p>
+                        });
+</p>
+<p>
+                    }
+</p>
+<p>
+                });
+</p>
+<p>
+            }, { threshold: 0.5 });
+</p>
+<p>
+            document.querySelectorAll('.skill-item').forEach(item =&gt; skillObserver.observe(item));
+</p>
+<p>
+            // Prevent form submission for demo
+</p>
+<p>
+            document.querySelectorAll('form').forEach(form =&gt; {
+</p>
+<p>
+                form.addEventListener('submit', (e) =&gt; {
+</p>
+<p>
+                    e.preventDefault();
+</p>
+<p>
+                });
+</p>
+<p>
+            });
+</p>
+<p>
+        &lt;/script&gt;
+</p>
+<p>
+    &lt;/body&gt;
+</p>
+<p>
+    &lt;/html&gt;
+</p>
